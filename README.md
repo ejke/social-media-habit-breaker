@@ -1,4 +1,4 @@
-# Urge Logger – Social Media Habit Breaker (Chrome Extension)
+# Social Media Habit Breaker (Chrome Extension)
 
 A minimal Chrome extension to log urges to check social media instead of actually opening it. Click the extension icon to open a tab with a big button and stats.
 
@@ -6,8 +6,7 @@ A minimal Chrome extension to log urges to check social media instead of actuall
 
 1. Open `chrome://extensions/`.
 2. Enable "Developer mode" (top-right).
-3. Click "Load unpacked" and select the folder:
-   - `/Users/eiker/Documents/code/some-habit-breaker`
+3. Click "Load unpacked" and select the folder
 4. Click the extension icon in the toolbar to open the logging page.
 
 ## Features
